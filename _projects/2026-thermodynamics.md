@@ -45,7 +45,6 @@ Determine what changes when the refrigerant is changed form R-134a to R-1234yf, 
 Table shows pressure, temperature, enthalpy and required entropy/specific-volume values for R-1234yf
 
 |State | Phase         | Pressure (bar) | Temp.(C) | Enthalpy (kj/kg) | Entropy (kj/kg*k) | Specific Volume (m^3/kg) |
-||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
 |  1   |Saturated Vapor|        3.73075 |    5     |       366.52     |      1.5987       |         0.048235         |
 |  2   |Saturated Mixture|      13.023  |    50    |       388.587    |      1.5987       |                          |
 |  2s  |Superheated Vapor|      13.023  |    50    |       395.94     |      1.5987       |                          |
