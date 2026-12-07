@@ -4,7 +4,7 @@ title: Comparison in Automobile Air Conditioning System from R-134a to R-1234yf
 description: Class project for Thermodynamics
 technologies:
   - N/A
-featured: false   # change to true to always show this project on your home page
+featured: True   # change to true to always show this project on your home page
 image: /assets/images/cycle.png
 imagealt: Refrigeration cycle 
 ---
