@@ -17,3 +17,35 @@ imagealt: Refrigeration cycle
 |Maximum factor of safety | 2.0 | 
 |Support conditions | Pin and roller | 
 |Sturctural configuration | Planar, pin-jointed trss|
+
+Loading conditions 
+• The bridge must support a uniformly distributed pedestrian load equivalent to a 30 
+kN total vertical load. 
+• The loading must be transferred symmetrically to the two longitudinal trusses. 
+• Include the self-weight of the truss members in your final design verification. 
+
+In addition the bridge must be: 
+• Rigid. 
+• Constructed from straight members connected by idealized pin joints. 
+• Symmetrical about the centerline of the bridge.
+
+## Executive Summary and Design Objecrives 
+we 
+
+## Intial Sketches and Proposed Truss Geometry
+
+## Dimensioned Engineering Drawings 
+
+## Free body diagrams 
+
+## Complete Member-Force Analysis 
+
+## Material and cross-section selection justification with stress analysis 
+
+## Vertical deflection calculation 
+
+## Total structural mass calculation
+ 
+## Comparison of design iterations 
+
+## Final design drawing and engineering recommendations
