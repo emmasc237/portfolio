@@ -1,0 +1,19 @@
+---
+layout: project
+title: Predestiran Bridge Design 
+description: Class project for Statics 
+technologies:
+  - N/A
+featured: True   # change to true to always show this project on your home page
+image: /assets/images/cycle.png
+imagealt: Refrigeration cycle 
+---
+## Design Requirements 
+|Parameter| Design Specifications |
+|Bridge Span | 12 m | 
+|Truss Height | 2.0-3.0 m |
+|Bridge Width | 2.0 m |
+|Maximum Vertical Load | 30 kN |
+|Maximum factor of safety | 2.0 | 
+|Support conditions | Pin and roller | 
+|Sturctural configuration | Planar, pin-jointed trss|
