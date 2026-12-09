@@ -136,7 +136,7 @@ Since at the minimum factor of safety is 3.89 it is well above the required FOS 
 |IJ JK|-1.0|2000|
 |DJ |0|3000|
 
-Total FnL (all FnL times the amount of each member added up) = 142,808,346
+Total FnL (all FnL times the amount of each member added up) = 142,808,369
 
 Since the deflection is only 8.36 mm down we know that our current dimensions and properties are sufficent to prevent going above the max deflection amount required by this design challenge. 
 
