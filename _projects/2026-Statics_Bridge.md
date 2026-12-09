@@ -5,8 +5,8 @@ description: Class project for Statics
 technologies:
   - N/A
 featured: True   # change to true to always show this project on your home page
-image: /assets/images/cycle.png
-imagealt: Refrigeration cycle 
+image: /assets/images/bridge_image.jpg
+imagealt: Bridge
 ---
 ## Design Requirements
 
@@ -31,7 +31,9 @@ In addition the bridge must be:
 • Constructed from straight members connected by idealized pin joints. 
 • Symmetrical about the centerline of the bridge.
 
-## Executive Summary and Design Objecrives 
+## Executive Summary and Design Objectives 
+
+My plan for this design challenge is to start out with a simple geometry and build from there. I will then take into account each of my requirments from loads, material, to cross section, self weight, stress, and deformation. My design objectives are to make this a simple to construct and test bridge while also making the geometry minimal, while still fullfilling all of my requirments. 
 
 ## Intial Sketches and Proposed Truss Geometry
 
@@ -121,7 +123,7 @@ Since at the minimum factor of safety is 3.89 it is well above the required FOS 
 
 ![Vertical Deflection]({{ site.baseurl }}/assets/images/vd2.jpg)
 
-|Member | Force (N) | Virtual force n | Length (mm)
+|Member | Force (N) | Virtual force n | 
 |AB FG| 0.333|2000|
 |BC EF| 0.333|2000|
 |CD DE| 0.667| 2000|
@@ -146,5 +148,34 @@ Since the deflection is only 8.36 mm down we know that our current dimensions an
  
 ## Comparison of design iterations 
 
+When creating my design there were many assumptions and things not taken into account. My desing started our with a very simple geometry without specified dimensions, that then got more specific and were calculated to fit the requirments. The material was a big step in the design process because by picking steel this material was strong so it allowed for the minmium orignal calculated area to be suffient in the deformation calculatoins, even including the self weight and other loads. This allowed me to keep minimal dimensions and cut down on expected weight. 
+
+|Parameter | Final Specification|
+|Material | 4130 Allow Steel| 
+|Geometry| Pratt|
+|Length | 12m |
+|Height | 2.5 m |
+|Width | 2 m |
+|Members Per Truss | 21 | 
+|Cross Section | 83.33 mm^2 |
+|Pedestrian Load | 15 kN per side| 
+|Member Self weight | 363.42 N |
+|FOS Min | 3.89 |
+|Max deflection | 8.36 mm |
+|Truss Mass | 74.09 kg |
+
 ## Engineering recommendations
+Overall choosing the Pratt truss allowed me to make a simple design and meet the FOS and deflectoin requirments. Another step to continue iterating this design and possible optimizing the cross section would be looking into buckling and how each member would connect and act. This design could also be tested with more materials to see futrther how this could continue to be optimized. Potentially making calculations with steel to see how the cross sectional area and weight stack up. 
+
+
+## References
+
+https://piersandpiles.com/different-types-of-pedestrian-bridges-load-capacities-materials-and-ideal-uses/
+
+https://chinasteelbuildsales.com/types-of-truss-bridges/
+
+https://steelstandart.com/grade/4130/
+
+
+
 
