@@ -92,14 +92,59 @@ Mechanical Properties - taken from steelstandart.com
 |Density | 7.85 g/cm^3|
 |yeild strength | 360 Mpa |
 | Modulus of Elasticity | 205 GPA | 
-## Stress and deflection calculation 
 
-## Stress analysis 
+![Cross Section]({{ site.baseurl }}/assets/images/cs.jpg)
+
+## Weight of the Truss
+
+The weight of the top, bottom, vertical and diagonal supports must be taken into acount in order to correctly account for the reaction forces and make stress calculations in the future. 
+
+![Weight]({{ site.baseurl }}/assets/images/sw.jpg)
+
+You must then update the load each member has and redo calculations at each joint in order to account for the self weight
+
+![Load]({{ site.baseurl }}/assets/images/updatedLoad.jpg)
+
+![Load]({{ site.baseurl }}/assets/images/updatedLoad2.jpg)
+
+
+
+## Stress calculation 
+
+![Stress]({{ site.baseurl }}/assets/images/stress.jpg)
+
+Since at the minimum factor of safety is 3.89 it is well above the required FOS of 2 so we know that the current dimensions and properties are sufficent to fullfill this requirment now all that is left is to check to ensure that the deflection does not go beyond the required amount. 
 
 # Vertical Deflection Calculations
 
+![Vertical Deflection]({{ site.baseurl }}/assets/images/vd.jpg)
+
+![Vertical Deflection]({{ site.baseurl }}/assets/images/vd2.jpg)
+
+|Member | Force (N) | Virtual force n | Length (mm)
+|AB FG| 0.333|2000|
+|BC EF| 0.333|2000|
+|CD DE| 0.667| 2000|
+|AH LG| -.6009|3605.55|
+|BH FL|0|3000|
+|HC EL|0.6009 |3605.55|
+|HI KL|-.667 |2000|
+|CI EK|0.5|3000|
+|ID DK|0.6009|3605.55|
+|IJ JK|-1.0|2000|
+|DJ |0|3000|
+
+Total FnL (all FnL times the amount of each member added up) = 142,808,346
+
+Since the deflection is only 8.36 mm down we know that our current dimensions and properties are sufficent to prevent going above the max deflection amount required by this design challenge. 
+
+
 ## Dimensioned Engineering Drawings 
+
+![Drawing]({{ site.baseurl }}/assets/images/fs.jpg)
+
  
 ## Comparison of design iterations 
 
-## Final design drawing and engineering recommendations
+## Engineering recommendations
+
