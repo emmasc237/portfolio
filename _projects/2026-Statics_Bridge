@@ -8,8 +8,10 @@ featured: True   # change to true to always show this project on your home page
 image: /assets/images/cycle.png
 imagealt: Refrigeration cycle 
 ---
-## Design Requirements 
+## Design Requirements
+
 |Parameter| Design Specifications |
+|---|---|
 |Bridge Span | 12 m | 
 |Truss Height | 2.0-3.0 m |
 |Bridge Width | 2.0 m |
@@ -30,6 +32,7 @@ In addition the bridge must be:
 • Symmetrical about the centerline of the bridge.
 
 ## Executive Summary and Design Objecrives 
+
 To begin I wanted to look at the different types of trusses that are commonly used on bridges. Three types I often saw were a Warren truss, Pratt Truss and Howe Truss. 
 
 Pratt Truss: Vertical components carry the compresson and Diagonals toward the center support tension. These bridges are effiencet for distances from 10 - 60 m 
