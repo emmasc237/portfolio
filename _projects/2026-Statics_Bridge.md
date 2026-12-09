@@ -33,6 +33,8 @@ In addition the bridge must be:
 
 ## Executive Summary and Design Objecrives 
 
+## Intial Sketches and Proposed Truss Geometry
+
 To begin I wanted to look at the different types of trusses that are commonly used on bridges. Three types I often saw were a Warren truss, Pratt Truss and Howe Truss. 
 
 Pratt Truss: Vertical components carry the compresson and Diagonals toward the center support tension. These bridges are effiencet for distances from 10 - 60 m 
@@ -46,10 +48,8 @@ Warren Truss: Uses equilateral or isosoceles triagnles on the diagonals to suppo
 Howe Truss: Uses dainoals for compresson and tension on the vertical, this tends to be the opposite of the Pratt design. Used for wood/timber bridge desings. 
 
 ![Howe Truss]({{ site.baseurl }}/assets/images/howe.jpg)
-
-
-
-## Intial Sketches and Proposed Truss Geometry
+ 
+ |||||||||||||||||||
 
 Based on the different characteristics of each truss geometry I am going to model my bridge off of a simple Pratt Truss since it is ideal for the length we are required of 12 meters and only having to support pedestrians. 
 
@@ -57,18 +57,48 @@ Initial Sketch
 
 ![Initial Sketch]({{ site.baseurl }}/assets/images/truss1.jpg)
 
-
-## Dimensioned Engineering Drawings 
-
 ## Free body diagrams 
 
-## Complete Member-Force Analysis 
+![Free body diagrams]({{ site.baseurl }}/assets/images/fbd.jpg)
 
-## Material and cross-section selection justification with stress analysis 
 
-## Vertical deflection calculation 
+## Complete Member-Force Analysis - Method of Joints  
 
-## Total structural mass calculation
+![Member-Force Analysis]({{ site.baseurl }}/assets/images/moj.jpg)
+
+|Members| Force (kN) | Type|
+|---|---|
+|AB FG | 4.167 | Tension|
+|BC EF | 4.167 | Tension|
+|CD DE | 6.667 | Tension|
+|AH LG | -7.512 | Compression| 
+|BH FL | 2.50 | Tension|
+|HC EL | 4.507 | Tension|
+|HI KL | -6.667 | Compression | 
+|CI EK | 1.250 | Compression | 
+|ID DK | 1.502 | Tension |
+|IJ JK | -7.5 | Compression | 
+|DJ | 0 | Zero Force|
+
+
+
+## Material and cross-section selection (mass calculations)
+
+The main three types of material I was deciding between was aluminum, steel and wood. The main thing I sought to consider was the life span of the material and if it would be able to support a simple pedestrian bridge. All those things considered steel has a good combination of strength and lack of corision that makes it ideal for my future calculations. Using the basic alloy steel 4130 as it is readily available and commonly used to construct bridges. 
+
+Mechanical Properties - taken from steelstandart.com 
+
+|Property | Amount |
+|Density | 7.85 g/cm^3|
+|yeild strength | 360 Mpa |
+| Modulus of Elasticity | 205 GPA | 
+## Stress and deflection calculation 
+
+## Stress analysis 
+
+# Vertical Deflection Calculations
+
+## Dimensioned Engineering Drawings 
  
 ## Comparison of design iterations 
 
