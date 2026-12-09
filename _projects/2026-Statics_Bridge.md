@@ -51,6 +51,13 @@ Howe Truss: Uses dainoals for compresson and tension on the vertical, this tends
 
 ## Intial Sketches and Proposed Truss Geometry
 
+Based on the different characteristics of each truss geometry I am going to model my bridge off of a simple Pratt Truss since it is ideal for the length we are required of 12 meters and only having to support pedestrians. 
+
+Initial Sketch 
+
+![Initial Sketch]({{ site.baseurl }}/assets/images/truss1.jpg)
+
+
 ## Dimensioned Engineering Drawings 
 
 ## Free body diagrams 
